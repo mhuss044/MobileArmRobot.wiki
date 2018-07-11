@@ -6,3 +6,9 @@ After having placed itself in front of the target, the pi takes another picture.
 
 Having grasped the target, the robot pi maneuvers to the robot back to the home position. 
 The object is then released. 
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/R4r8J2B06_M" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BbUbI-8GJ5g" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
