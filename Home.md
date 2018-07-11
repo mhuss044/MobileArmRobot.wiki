@@ -9,7 +9,4 @@ The object is then released.
 
 [![Presentation](https://img.youtube.com/vi/R4r8J2B06_M/0.jpg)](https://www.youtube.com/watch?v=R4r8J2B06_M)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/R4r8J2B06_M" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BbUbI-8GJ5g" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+[![Presentation](https://img.youtube.com/vi/BbUbI-8GJ5g/0.jpg)](https://www.youtube.com/watch?v=BbUbI-8GJ5g)
