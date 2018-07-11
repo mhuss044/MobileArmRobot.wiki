@@ -8,5 +8,6 @@ Having grasped the target, the robot pi maneuvers to the robot back to the home 
 The object is then released. 
 
 [![Presentation](https://img.youtube.com/vi/R4r8J2B06_M/0.jpg)](https://www.youtube.com/watch?v=R4r8J2B06_M)
-
+https://www.youtube.com/watch?v=R4r8J2B06_M
 [![Presentation](https://img.youtube.com/vi/BbUbI-8GJ5g/0.jpg)](https://www.youtube.com/watch?v=BbUbI-8GJ5g)
+https://www.youtube.com/watch?v=BbUbI-8GJ5g
