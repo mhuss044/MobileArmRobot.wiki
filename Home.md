@@ -7,7 +7,8 @@ After having placed itself in front of the target, the pi takes another picture.
 Having grasped the target, the robot pi maneuvers to the robot back to the home position. 
 The object is then released. 
 
-[![Presentation](https://img.youtube.com/vi/R4r8J2B06_M/0.jpg)](https://www.youtube.com/watch?v=R4r8J2B06_M)
-https://www.youtube.com/watch?v=R4r8J2B06_M
-[![Presentation](https://img.youtube.com/vi/BbUbI-8GJ5g/0.jpg)](https://www.youtube.com/watch?v=BbUbI-8GJ5g)
-https://www.youtube.com/watch?v=BbUbI-8GJ5g
+[![Presentation](https://img.youtube.com/vi/_rx5fLndBoY/0.jpg)](https://www.youtube.com/watch?v=_rx5fLndBoY)
+https://www.youtube.com/watch?v=_rx5fLndBoY
+[![Presentation](https://img.youtube.com/vi/LLRKCYidRPY/0.jpg)](https://www.youtube.com/watch?v=LLRKCYidRPY)
+https://www.youtube.com/watch?v=LLRKCYidRPY
+
